@@ -1,0 +1,57 @@
+:root {
+  color-scheme: dark;
+  --bg: #0b1021;
+  --panel: #121a31;
+  --panel-2: #1a2342;
+  --text: #ecf0ff;
+  --muted: #9facd5;
+  --accent: #826bff;
+  --accent-2: #34d4ff;
+  --success: #33d69f;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: radial-gradient(circle at top, #1d2752, var(--bg));
+  color: var(--text);
+  font-family: Inter, Segoe UI, sans-serif;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.page-wrap {
+  min-height: 100vh;
+}
+
+.container {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 1.25rem;
+}
+
+.panel {
+  background: linear-gradient(160deg, var(--panel), var(--panel-2));
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 16px;
+}
+
+.btn {
+  border: none;
+  border-radius: 12px;
+  padding: 0.7rem 1rem;
+  cursor: pointer;
+  color: white;
+  font-weight: 600;
+  background: linear-gradient(120deg, var(--accent), var(--accent-2));
+}
+
+.muted {
+  color: var(--muted);
+}
